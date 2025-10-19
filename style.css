@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+/* Left Section */
+.left-section {
+    flex: 1;
+ background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80') no-repeat center center/cover;
+
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.3);
+    color: #fff;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 30px;
+}
+
+
+.social-icons {
+    margin-top: 350px;
+}
+
+.social-icons img {
+    width: 35px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* Right Section */
+.right-section {
+    flex: 1;
+    background-color: #013158;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.login-box {
+    text-align: center;
+    width: 300px;
+}
+
+.login-box h2 {
+    font-size: 22px;
+    border: 2px solid #fff;
+    padding: 10px;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.social-login a img {
+    width: 30px;
+    margin: 0 8px;
+}
+
+.login-box p {
+    margin: 15px 0;
+    font-size: 13px;
+    color: #ccc;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    font-size: 14px;
+}
+
+form input[type="email"],
+form input[type="password"] {
+    padding-left: 15px;
+}
+
+.forgot {
+    color: #fff;
+    font-size: 12px;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    color: #1d3b68;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
